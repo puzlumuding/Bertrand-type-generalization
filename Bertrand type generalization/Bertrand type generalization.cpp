@@ -4,7 +4,7 @@ using namespace std;
 
 int main() {
     int n, asalsayı = 0;
-
+    cout << "iki sayi arasindaki asal sayi bulma programi" << endl;
     cout << "Bir sayi girin (n): ";
     cin >> n;
 
