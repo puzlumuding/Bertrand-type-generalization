@@ -1,17 +1,17 @@
-﻿#include <iostream>
+#include <iostream>
 
 using namespace std;
 
 int main() {
     int n, asalsayı = 0;
-    cout << "iki sayi arasindaki asal sayi bulma programi" << endl;
+    cout << "iki sayi arasındaki asal sayi bulma programi" << endl;
     cout << "Bir sayi girin (n): ";
     cin >> n;
 
     if (!cin) {
-     cout << "Hatalı islem yaptiniz! Lutfen sadece sayi girin.";
-     return 0;
-    
+        cout << "Hatalı islem yaptiniz! Lutfen sadece sayi girin.";
+        return 0;
+    }
      cout << "Bulunan asallar: ";
 
 
