@@ -8,7 +8,11 @@ int main() {
     cout << "Bir sayi girin (n): ";
     cin >> n;
 
-    cout << "Bulunan asallar: ";
+    if (!cin) {
+     cout << "Hatalı islem yaptiniz! Lutfen sadece sayi girin.";
+     return 0;
+    
+     cout << "Bulunan asallar: ";
 
 
     for (int i = n + 1; i < 2 * n; i++) {
